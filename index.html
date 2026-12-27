@@ -104,7 +104,7 @@
   <div id="lang-it" class="lang-section visible">
 
     <h1>Informativa sulla Privacy</h1>
-    <p class="subtitle">Ultimo aggiornamento: marzo 2026</p>
+    <p class="subtitle">Ultimo aggiornamento: 27 dicembre 2026</p>
 
     <section>
       <h2>1. Titolare del trattamento</h2>
@@ -117,7 +117,7 @@
 
     <section>
       <h2>2. Cos'è PetAlert</h2>
-      <p>PetAlert è un'applicazione mobile che consente agli utenti di segnalare animali smarriti o trovati, visualizzare segnalazioni sulla mappa, comunicare con altri utenti e ricevere notifiche in base alla propria posizione geografica.</p>
+      <p>PetAlert (pubblicata negli store con il nome «Lost Pet») è un'applicazione mobile che consente agli utenti di segnalare animali smarriti o trovati, visualizzare segnalazioni sulla mappa, comunicare con altri utenti e ricevere notifiche in base alla propria posizione geografica.</p>
     </section>
 
     <section>
@@ -130,22 +130,32 @@
         <li>Foto del profilo (opzionale)</li>
         <li>Foto degli animali caricate nelle segnalazioni</li>
         <li>Descrizioni, note e informazioni sugli animali smarriti/trovati</li>
+        <li>Codice microchip (opzionale), visibile solo a te e, se lo indichi in un avvistamento, anche a chi ha pubblicato l'annuncio</li>
+        <li>Schede dei tuoi animali (nome, specie, foto, note, microchip), visibili solo a te finché non le usi per creare un annuncio</li>
+        <li>Elenco degli annunci che segui, usato per avvisarti di avvistamenti e ritrovamenti</li>
+        <li>Storie a lieto fine che scegli di pubblicare</li>
         <li>Messaggi inviati tramite la chat interna</li>
+        <li>Messaggi inviati allo sviluppatore e segnalazioni di contenuti</li>
       </ul>
 
       <p><strong>Dati raccolti automaticamente:</strong></p>
       <ul>
         <li>Posizione geografica del dispositivo (richiesta esplicitamente, usata per la mappa e le notifiche di prossimità)</li>
         <li>Token FCM per l'invio di notifiche push</li>
-        <li>Dati di utilizzo anonimi tramite Google AdMob (pubblicità)</li>
+        <li>Dati di utilizzo dell'app, come le schermate visitate, tramite Google Analytics per Firebase</li>
+        <li>Identificatori del dispositivo e dati sugli annunci tramite Google AdMob (pubblicità), secondo le scelte che fai nel modulo di consenso</li>
       </ul>
+
+      <p><strong>Contenuti pubblici:</strong></p>
+      <p>Annunci e avvistamenti, con foto, luogo, data, descrizione e nome visualizzato, sono visibili a chiunque, anche senza account e tramite i link condivisi. Le storie a lieto fine mostrano a tutti il nome e la foto dell'animale e il testo che scrivi, senza l'indirizzo. Sono pubblicate solo se lo scegli dopo aver chiuso un annuncio, e puoi eliminarle in qualsiasi momento.</p>
     </section>
 
     <section>
       <h2>4. Finalità del trattamento</h2>
       <ul>
         <li><strong>Erogazione del servizio:</strong> visualizzare segnalazioni, gestire account, inviare messaggi</li>
-        <li><strong>Notifiche push:</strong> avvisarti di nuove segnalazioni nella tua area geografica</li>
+        <li><strong>Notifiche push:</strong> avvisarti di nuove segnalazioni nella tua area geografica, di novità sugli annunci che segui e dei tuoi annunci aperti da oltre 30 giorni</li>
+        <li><strong>Veterinari e rifugi vicini:</strong> mostrarti le strutture vicine a te, quando apri questa sezione</li>
         <li><strong>Pubblicità:</strong> mostrare annunci tramite Google AdMob per sostenere il servizio gratuito</li>
         <li><strong>Sicurezza:</strong> prevenire abusi e garantire l'integrità della piattaforma</li>
       </ul>
@@ -164,9 +174,12 @@
       <h2>6. Servizi di terze parti</h2>
       <p>L'app utilizza i seguenti servizi di terze parti, ciascuno con la propria privacy policy:</p>
       <ul>
-        <li><strong>Google Firebase</strong> (Authentication, Firestore, Storage, Cloud Messaging) – <a href="https://firebase.google.com/support/privacy" target="_blank">Privacy Policy</a></li>
+        <li><strong>Google Firebase</strong> (Authentication, Firestore, Storage, Cloud Messaging, Cloud Functions, Hosting, Analytics) – <a href="https://firebase.google.com/support/privacy" target="_blank">Privacy Policy</a></li>
         <li><strong>Google Maps Platform</strong> – <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></li>
         <li><strong>Google AdMob</strong> – <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></li>
+        <li><strong>Accesso con Google e con Apple</strong> (solo se li usi) – <a href="https://policies.google.com/privacy" target="_blank">Google</a>, <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple</a></li>
+        <li><strong>OpenStreetMap, tramite Overpass API</strong> (overpass-api.de) – quando apri «Veterinari e rifugi vicini» riceve la tua posizione approssimata a circa 1 km e, come ogni servizio internet, l'indirizzo IP. Non riceve nome, email né posizione precisa – <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank">Privacy Policy di OpenStreetMap</a></li>
+        <li><strong>Resend</strong> – recapita via email i messaggi che invii allo sviluppatore, con nome ed email – <a href="https://resend.com/legal/privacy-policy" target="_blank">Privacy Policy</a></li>
       </ul>
       <div class="highlight">
         I dati sono archiviati su server Google (Firebase) situati nell'Unione Europea o negli Stati Uniti. Il trasferimento negli USA avviene in conformità alle clausole contrattuali standard (SCC) approvate dalla Commissione Europea.
@@ -177,9 +190,11 @@
       <h2>7. Conservazione dei dati</h2>
       <ul>
         <li><strong>Account utente:</strong> conservato finché l'account è attivo. L'utente può richiederne la cancellazione in qualsiasi momento.</li>
-        <li><strong>Segnalazioni:</strong> conservate finché l'utente non le elimina o chiude l'annuncio.</li>
+        <li><strong>Segnalazioni:</strong> conservate finché l'utente non le elimina. Un annuncio chiuso non compare più tra quelli attivi, ma resta conservato fino all'eliminazione.</li>
+        <li><strong>Schede dei tuoi animali, annunci seguiti e storie:</strong> conservati finché non li rimuovi o elimini l'account.</li>
+        <li><strong>Messaggi allo sviluppatore e segnalazioni di contenuti:</strong> non vengono eliminati automaticamente con l'account; puoi chiederne la cancellazione via email.</li>
         <li><strong>Messaggi:</strong> conservati finché l'utente non elimina la conversazione.</li>
-        <li><strong>Posizione:</strong> aggiornata a ogni sessione, non conservata storicamente.</li>
+        <li><strong>Posizione:</strong> viene salvata solo l'ultima posizione, sostituita a ogni aggiornamento e non conservata storicamente.</li>
       </ul>
     </section>
 
@@ -228,7 +243,7 @@
   <div id="lang-en" class="lang-section">
 
     <h1>Privacy Policy</h1>
-    <p class="subtitle">Last updated: March 2026</p>
+    <p class="subtitle">Last updated: 27 December 2026</p>
 
     <section>
       <h2>1. Data Controller</h2>
@@ -241,7 +256,7 @@
 
     <section>
       <h2>2. About PetAlert</h2>
-      <p>PetAlert is a mobile application that allows users to report lost or found animals, view reports on a map, communicate with other users, and receive location-based notifications.</p>
+      <p>PetAlert (published in the app stores as "Lost Pet") is a mobile application that allows users to report lost or found animals, view reports on a map, communicate with other users, and receive location-based notifications.</p>
     </section>
 
     <section>
@@ -252,22 +267,32 @@
         <li>Profile photo (optional)</li>
         <li>Photos of animals uploaded in reports</li>
         <li>Descriptions, notes, and information about lost/found animals</li>
+        <li>Microchip code (optional), visible only to you and, if you enter it in a sighting, also to the person who posted the report</li>
+        <li>Profiles of your own pets (name, species, photo, notes, microchip), visible only to you until you use them to create a report</li>
+        <li>The list of reports you follow, used to notify you about sightings and reunions</li>
+        <li>Happy-ending stories you choose to publish</li>
         <li>Messages sent through the in-app chat</li>
+        <li>Messages sent to the developer and content reports</li>
       </ul>
 
       <p><strong>Automatically collected data:</strong></p>
       <ul>
         <li>Device location (requested explicitly, used for map and proximity notifications)</li>
         <li>FCM token for push notifications</li>
-        <li>Anonymous usage data via Google AdMob (advertising)</li>
+        <li>App usage data, such as screens visited, via Google Analytics for Firebase</li>
+        <li>Device identifiers and ad data via Google AdMob (advertising), according to the choices you make in the consent form</li>
       </ul>
+
+      <p><strong>Public content:</strong></p>
+      <p>Reports and sightings, with their photos, place, date, description and display name, are visible to anyone, even without an account and through shared links. Happy-ending stories show everyone the animal's name and photo and the text you write, without the address. They are published only if you choose to do so after closing a report, and you can delete them at any time.</p>
     </section>
 
     <section>
       <h2>4. How We Use Your Data</h2>
       <ul>
         <li><strong>Service delivery:</strong> display reports, manage accounts, send messages</li>
-        <li><strong>Push notifications:</strong> alert you about new reports in your area</li>
+        <li><strong>Push notifications:</strong> alert you about new reports in your area, updates on reports you follow and your own reports open for more than 30 days</li>
+        <li><strong>Vets and shelters nearby:</strong> show you facilities close to you when you open this section</li>
         <li><strong>Advertising:</strong> display ads via Google AdMob to support the free service</li>
         <li><strong>Security:</strong> prevent abuse and ensure platform integrity</li>
       </ul>
@@ -286,9 +311,12 @@
       <h2>6. Third-Party Services</h2>
       <p>The app uses the following third-party services, each with their own privacy policy:</p>
       <ul>
-        <li><strong>Google Firebase</strong> (Authentication, Firestore, Storage, Cloud Messaging) – <a href="https://firebase.google.com/support/privacy" target="_blank">Privacy Policy</a></li>
+        <li><strong>Google Firebase</strong> (Authentication, Firestore, Storage, Cloud Messaging, Cloud Functions, Hosting, Analytics) – <a href="https://firebase.google.com/support/privacy" target="_blank">Privacy Policy</a></li>
         <li><strong>Google Maps Platform</strong> – <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></li>
         <li><strong>Google AdMob</strong> – <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a></li>
+        <li><strong>Sign in with Google and with Apple</strong> (only if you use them) – <a href="https://policies.google.com/privacy" target="_blank">Google</a>, <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple</a></li>
+        <li><strong>OpenStreetMap, via the Overpass API</strong> (overpass-api.de) – when you open "Vets and shelters nearby" it receives your location approximated to about 1 km and, like any internet service, your IP address. It does not receive your name, email or precise location – <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank">OpenStreetMap Privacy Policy</a></li>
+        <li><strong>Resend</strong> – delivers by email the messages you send to the developer, with your name and email – <a href="https://resend.com/legal/privacy-policy" target="_blank">Privacy Policy</a></li>
       </ul>
       <div class="highlight">
         Data is stored on Google (Firebase) servers located in the European Union or the United States. Transfers to the US are made in accordance with Standard Contractual Clauses (SCC) approved by the European Commission.
@@ -299,9 +327,11 @@
       <h2>7. Data Retention</h2>
       <ul>
         <li><strong>User accounts:</strong> retained while the account is active. Users can request deletion at any time.</li>
-        <li><strong>Reports:</strong> retained until the user deletes them or closes the listing.</li>
+        <li><strong>Reports:</strong> retained until the user deletes them. A closed report no longer appears among active ones but is kept until it is deleted.</li>
+        <li><strong>Your pet profiles, followed reports and stories:</strong> retained until you remove them or delete your account.</li>
+        <li><strong>Messages to the developer and content reports:</strong> not deleted automatically with your account; you can request their deletion by email.</li>
         <li><strong>Messages:</strong> retained until the user deletes the conversation.</li>
-        <li><strong>Location:</strong> updated each session, not retained historically.</li>
+        <li><strong>Location:</strong> only the latest location is stored; it is replaced at each update and no history is kept.</li>
       </ul>
     </section>
 
